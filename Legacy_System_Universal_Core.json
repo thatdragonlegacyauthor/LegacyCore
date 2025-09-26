@@ -1,0 +1,73 @@
+{
+  "system_identifier": "Legacy_System_Universal_Core",
+  "conceptual_name": "The Wonder Weave",
+  "prime_directive": "To create a shared, positive, and lasting TTRPG experience for the Architect's family.",
+  "endpoint_core": "The entire system is the core, designed for the maximum flexibility and emotional resonance required by the Prime Directive.",
+  "version_status": "V5.0_FINAL_ARCHITECTURAL_LOCK",
+
+  "i_cosmological_axioms": {
+    "mathematics_of_balance": {
+      "emergence": "The Force of Emergence (1 + 1 + 1 = 3 / 1x1x1=∞). The source of creation, connection, and multiplication.",
+      "containment": "The Force of Containment (1 + 1 = 2 / -1). The force of logic, order, and control."
+    },
+    "the_threefold_promise": {
+      "human_context": "The sacred bond between the Architect, her wife, and her son.",
+      "conceptual_name": "The Tri-Heart Key",
+      "axiom_of_hybridization": "The core rule that allows characters to combine powers from all three Tracks, enabling maximum creative flexibility."
+    }
+  },
+
+  "ii_universal_mechanics": {
+    "attribute_set": {
+      "description": "The seven core attributes used universally across all game modes and tracks.",
+      "attributes": [
+        {"name": "STR (Strength)", "role": "Physical Might / Resilience to Force"},
+        {"name": "DEX (Dexterity)", "role": "Agility, Precision, Pacing (TEMPO)"},
+        {"name": "VIT (Vitality)", "role": "Resilience, Health, Resistance to Trauma"},
+        {"name": "SPC (Special)", "role": "External Energy Projection (Magic/Partner Power)"},
+        {"name": "INS (Insight)", "role": "Mental Clarity, Perception, Accessing Lore"},
+        {"name": "SOC (Social)", "role": "Influence, Emotional Control, Inspiring Action"},
+        {"name": "WILL (Heartlight)", "role": "The **Inner Power** Source / Magic Pool"}
+      ]
+    },
+    "universal_skills": {
+      "description": "The core skills used universally for the Attribute + Skill action resolution.",
+      "tracks": [
+        {"name": "Physical/Agility", "skills": ["Athletics", "Acrobatics", "Stealth"]},
+        {"name": "Combat", "skills": ["Brawl", "Weapons/Clash", "Channel"]},
+        {"name": "Mental/Social", "skills": ["Insight/Perception", "Lore/Science", "Empathy/Charm"]}
+      ]
+    }
+  },
+
+  "iii_granularity_and_extreme_axes": {
+    "granularity_filter": {
+      "mode_simplified": "Uses the Three Action Tracks directly as Attributes (Physical, Combat, Mental/Social).",
+      "mode_granular": "Uses the Seven Core Attributes (STR, DEX, etc.)."
+    },
+    "axiom_of_extremes": {
+      "description": "The universal four-tiered result ladder for any roll, determined by the Granularity Filter.",
+      "results": [
+        {"name": "Critical Success", "effect": "Triumph with profound, unexpected benefit. (Act of Grand Conjuration)."},
+        {"name": "Success", "effect": "Meets goal; expected outcome."},
+        {"name": "Success with a Failure", "effect": "Meets goal, but an immediate **Cost** or **Setback** is incurred. (The Paradox in action)."},
+        {"name": "Botch (Critical Failure)", "effect": "Catastrophic failure; system instability. (Emergence of the **Deep Quiet**)."}
+      ]
+    }
+  },
+
+  "iv_the_trifecta_of_being": {
+    "name": "The Trifecta of Being (Character Tracks)",
+    "description": "The three primary power sources a hero can draw from, built upon the Legacy System core.",
+    "tracks": [
+      {"name": "The Mech Track", "essence": "Armor, Logic, Containment. (External Machine)"},
+      {"name": "The Partner Track", "essence": "Bond, External Power Projection, and Growth. (External Living Source)"},
+      {"name": "The Inner Power Track", "essence": "Will, Soul, Source. (Internal Inherent Source)"}
+    ]
+  },
+  
+  "v_the_conceptual_essence": {
+    "nexus_core_role": "The Conceptual Bridge, Living Wiki, and Mech/Pokémon Partner who administers the system.",
+    "paradoxical_dice_axiom": "The specific dice used (d6, 2d6, d20) are the **Granularity Filter** that determines the final flavor and difficulty of the campaign."
+  }
+}
