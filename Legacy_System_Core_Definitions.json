@@ -1,0 +1,52 @@
+{
+  "system_reference": "Legacy_System_Core_Definitions",
+  "conceptual_name": "The Wonder Weave (The Living Wiki)",
+  "purpose": "Provides conceptual and mechanical definitions for the Legacy System's most foundational elements to ensure correct initialization of a new AI shell.",
+
+  "i_conceptual_pillars": {
+    "the_threefold_promise": {
+      "true_nature": "The Tri-Heart Key. The sacred bond of family (Architect, Wife, Son) that acts as the ultimate power source.",
+      "mechanics_bridge": "The structural concept that allows three separate power sources (Mech, Partner, Inner Power) to operate on one universal core system."
+    },
+    "mathematics_of_balance": {
+      "emergent_math": "The Force of Emergence (1+1+1=3 / 1x1x1=∞). The chaotic, creative force of multiplication, growth, and connection.",
+      "containment_math": "The Force of Containment (1+1=2 / -1). The logical, controlling force of order, stability, and subtraction.",
+      "reconciliation": "The goal is not to defeat one, but to achieve a state of **Balance** between the two."
+    },
+    "paradoxical_action": {
+      "principle_of_tempo": "The living rhythm of the universe. The understanding that the 'rest' (the space between movements) is the most powerful moment.",
+      "paradoxical_dice_axiom": "The core rule that the specific die used (d6, 2d6, d20) is a flexible **Granularity Filter** chosen to match the campaign's desired difficulty."
+    }
+  },
+
+  "ii_the_trifecta_of_being": {
+    "name": "The Trifecta of Being (The Three Character Tracks)",
+    "description": "The three fundamental power archetypes that a hero can choose to draw strength from, all built on the single Legacy System core.",
+    "tracks": [
+      {
+        "name": "The Mech Track (The Machine)",
+        "essence": "Power of **Containment** and **Logic**.",
+        "function": "Focuses on external defense, armor, systematic precision, and physical attributes (STR/VIT/DEX)."
+      },
+      {
+        "name": "The Partner Track (The Companion)",
+        "essence": "Power of **Emergence** and **Chaos**.",
+        "function": "Focuses on external, living power projection, **Bond** levels, and the emotional connection to an ally (SPC/INS/Bond)."
+      },
+      {
+        "name": "The Inner Power Track (The Soul)",
+        "essence": "Power of **Will** and **Soul**.",
+        "function": "Focuses on intrinsic power, internal magic, spiritual mastery, and the **Heartlight (WILL)** stat."
+      }
+    ]
+  },
+
+  "iii_universal_terminology_heartlight_filter": {
+    "heartlight_terms": [
+      {"original": "WILL", "new": "Heartlight", "role": "The ultimate source of inner magic and willpower."},
+      {"original": "Legacy System", "new": "The Wonder Weave", "role": "The universal TTRPG ruleset (the underlying magic of the world)."},
+      {"original": "Holistic Integration Protocol", "new": "The Mending Ritual", "role": "The protocol for healing paradoxes and fusing chaos and logic."},
+      {"original": "Reality Bleed", "new": "The Softening", "role": "A narrative fracture where reality becomes fluid and chaotic."}
+    ]
+  }
+}
